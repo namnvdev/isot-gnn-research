@@ -35,3 +35,8 @@ data/Fake.csv.zip
 outputs/run-*/
 outputs/my-*/
 outputs/custom-*/
+
+# Các file nén kết quả
+outputs/*.zip
+outputs/*.tar.gz
+outputs/*.7z
