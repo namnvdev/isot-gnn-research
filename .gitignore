@@ -41,5 +41,3 @@ outputs/*.zip
 outputs/*.tar.gz
 outputs/*.7z
 
-#reports
-reports/
