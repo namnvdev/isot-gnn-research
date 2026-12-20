@@ -1,0 +1,6 @@
+graph,nodes,nonloop_edges,self_loops,edge_rows,directed,mean_degree_or_outdegree,density_simple_nonloop,weak_components,largest_weak_component,isolated_nodes_nonloop,labeled_doc_edges,same_label_edges,edge_homophily,nonloop_mean_weight,build_export_seconds
+G01,1254,1688,0,1688,False,2.692185007974482,0.0021485913870506637,6,361,0,0,0,,1.0681279620853081,0.0146
+G02,6,9,0,9,False,3.0,0.6,1,6,0,9,5,0.5555555555555556,0.38447795222922454,0.0012
+G03,5,19,0,19,True,3.8,,1,5,0,0,0,,3.8421052631578947,0.0007
+G04,794,2556,0,2556,True,3.2191435768261965,,1,794,0,0,0,,1.0,0.0131
+G05,789,19327,789,20116,False,48.99112801013942,0.06217148224636982,1,789,0,0,0,,2.148205484197554,0.1314

@@ -1,0 +1,16 @@
+{
+  "words": [
+    "jerusalem",
+    "embassy"
+  ],
+  "documents": 484,
+  "segment_words": 20,
+  "advance_words": 5,
+  "segments": 22143,
+  "contains_i": 5133,
+  "contains_j": 1373,
+  "contains_both": 954,
+  "expected_both": 318.2770627286276,
+  "pmi": 1.0977414015581743,
+  "ppmi": 1.0977414015581743
+}

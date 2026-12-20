@@ -1,0 +1,8 @@
+source,target,relation,weight,evidence_count
+D1::capital,D1::future,cooccurs,1,1
+D1::capital,D1::israeli,cooccurs,1,1
+D1::capital,D1::jerusalem,cooccurs,1,1
+D1::future,D1::jerusalem,cooccurs,1,1
+D1::israeli,D1::jerusalem,cooccurs,1,1
+D1::jerusalem,D1::recognizing,cooccurs,2,2
+D1::jerusalem,D1::status,cooccurs,1,1

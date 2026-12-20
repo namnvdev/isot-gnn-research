@@ -1,0 +1,16 @@
+{
+  "profile": "pilot",
+  "seed": 2026,
+  "limit_per_class": 150,
+  "min_df": 2,
+  "max_vocab": 4000,
+  "max_words_per_doc": 100,
+  "knn_k": 5,
+  "cosine_threshold": 0.15,
+  "knn_batch": 128,
+  "word_window": 2,
+  "pmi_window": 20,
+  "pmi_stride": 5,
+  "pmi_min_count": 3,
+  "entities_file": "entities_isot.json"
+}

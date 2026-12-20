@@ -1,0 +1,17 @@
+source,target,relation,weight,evidence_count
+T001362,W:embassy,tfidf,5.3504855918,1
+T001362,W:jerusalem,tfidf,0.567320781757,1
+T001362,W:peace,tfidf,3.72002798897,1
+F009257,W:embassy,tfidf,10.7009711836,1
+F009257,W:israeli,tfidf,1.35595537123,1
+F009257,W:jerusalem,tfidf,2.69477371335,1
+F009257,W:peace,tfidf,4.46403358676,1
+F009261,W:embassy,tfidf,9.63087406524,1
+F009261,W:israeli,tfidf,2.25992561872,1
+F009261,W:jerusalem,tfidf,1.98562273615,1
+F009261,W:peace,tfidf,4.46403358676,1
+W:embassy,W:jerusalem,ppmi,1.09774140156,954
+W:embassy,W:peace,ppmi,0.280446300565,169
+W:israeli,W:jerusalem,ppmi,0.03760869742,789
+W:israeli,W:peace,ppmi,0.404995623001,457
+W:jerusalem,W:peace,ppmi,0.409716786571,719

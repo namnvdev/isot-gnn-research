@@ -1,0 +1,4 @@
+source,target,relation,weight,evidence_count
+E:Israel,E:Jerusalem,co_mentioned,95,95
+E:Israel,E:Trump,co_mentioned,84,84
+E:Jerusalem,E:Trump,co_mentioned,91,91

@@ -1,0 +1,10 @@
+source,target,relation,weight,evidence_count
+D1,D3,cosine_knn,0.214814967646,1
+D1,D6,cosine_knn,0.227196036646,1
+D2,D3,cosine_knn,0.4277802125,1
+D2,D6,cosine_knn,0.344093360889,1
+D3,D5,cosine_knn,0.409321375692,1
+D3,D6,cosine_knn,0.429751784953,1
+D4,D5,cosine_knn,0.301844349478,1
+D4,D6,cosine_knn,0.305698581593,1
+D5,D6,cosine_knn,0.799800900666,1

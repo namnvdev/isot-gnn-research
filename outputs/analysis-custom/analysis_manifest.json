@@ -1,0 +1,86 @@
+{
+  "status": "completed",
+  "scope": "descriptive V9/V10; no GNN training or test performance",
+  "python": "3.13.17",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2"
+  },
+  "lineage": {
+    "jerusalem": {
+      "run_dir": "outputs\\jerusalem",
+      "input_sha256": {
+        "run_manifest.json": "5d89d6a51dba46be31af4648929b9dd28c898e77c84e9d1f0807ee56cf6e9b98",
+        "config_used.json": "f6be653b7aa3d9fb2d6e9fc2a8687311f5056d0b590478cfc3548cd577158117",
+        "entity_rules_used.json": "f2db18a2054a61ca5b44ade790dc02f89d2b74f42a1c48ffdc6f9bd2557dc053",
+        "data_audit.json": "92f16cada60c8babc7d5363ce34a391c8b9a704c949a5dad4f1b0f7e0906c91b",
+        "articles.csv.gz": "657dcb5f1e91befaba6ea4661c847446c284d49ec358e800256c2c3863d56da1",
+        "features/article_index.csv": "56238f4a544f6f428c2969e3ecc60020bf62dbd70d6a0f0157e343c7d9611645",
+        "features/tfidf_smooth_l2.npz": "f23a16fe990fbd06d03d81065b322cbdf209e5e997de95daad0a5bc4501099e0",
+        "G01/edges.csv.gz": "c8d60d799f0bc22b882b6defad21bc8e7bbdcb774da4bc34b2421a92f6457763",
+        "G03/mentions.csv.gz": "379a06ed0b9006c4acebd3c8c7fcb17867781c72bbbb53e87e973d7498d739ee",
+        "G03/evidence.csv.gz": "5b8153a9692e53abd8d3090aefca6d14a50ce4b91c3c58446b0cca32d9a03a8e",
+        "G04/edges.csv.gz": "c60ee052fa86080c5a351a5ad0f6bed0ff39843dbe647ed954e084c7065a811f",
+        "G05/nodes.csv.gz": "67b78ed26c6a52d1b441260b4ae78ae3322d0b8111c37a60b9c016fd09cb72c4",
+        "G05/edges.csv.gz": "c23d449d4b241d6feafe238cdb7cd42d85ea962cf33d14f1bc34052bd8ac53c8"
+      }
+    },
+    "pilot": {
+      "run_dir": "outputs\\pilot",
+      "input_sha256": {
+        "run_manifest.json": "b3779bca7c18b5253566e0931b5dabdc0bce2447f233eb9526334cb4c39bef10",
+        "config_used.json": "c3d381cbdbc008701635a5112c996d9b6eaad4b606f45465c33ec3fe682797ec",
+        "entity_rules_used.json": "9b51b80e512c4b094d9b135aff6e1ed58b07441bb3ac6d9c184038bfc09d2727",
+        "data_audit.json": "c1c20149f5c9df02e31edb0278f9b1dfd714a043796ed0e57f8a60f92c425944",
+        "articles.csv.gz": "13b6735aecf587a2e7d9feadaf455e84fe7657cbde09c418ca1763ac38c0fd5d",
+        "features/article_index.csv": "fb72e1f4610e81234e101e059566af155fbf62d1fadf6e9af7e231c965590842",
+        "features/tfidf_smooth_l2.npz": "5e2168d7d25435a95ed622314b3d5da9b0a253ad4daf0d7f8ca1ebc886f47f82",
+        "G01/edges.csv.gz": "fb5dd97c3b02b58b4e1151514afead455cceb12bd7298c480763759f1ef1123c",
+        "G03/mentions.csv.gz": "c3aa3d156f8042eb2e7273ec4a3ae3302d571138db7bf361d493a2478cd7ce05",
+        "G03/evidence.csv.gz": "66d6637fc4961473f61e718b0ac39b4c7de076bcf1986426ba856b95878dc1b8",
+        "G04/edges.csv.gz": "889ba98d1960ecffa02ff737aa43084b0df0bb63e7875e7b236b1772431ba400",
+        "G05/nodes.csv.gz": "1562dec0bae689eb145098f2c6c1c403035c2a5052a60aa9143bf44d65aa197d",
+        "G05/edges.csv.gz": "850eb872b6775b51cd23214aa8f91a5d7eb522a2ef259e9fee64cd2ffcb4efcb"
+      }
+    },
+    "jerusalem_all": {
+      "run_dir": "outputs\\run-jerusalem-all",
+      "input_sha256": {
+        "run_manifest.json": "a4e993a3a8605c7e5680c8eea0c6d6392e682db7dbebe1d44d1691e12fb51297",
+        "config_used.json": "3194bfd8d64333c2e324c8346575943b487cb9479b1b7e3304e12218d6c930a1",
+        "entity_rules_used.json": "5d0de626b8ee541702e1fbe59473a7dbe7e0bb321034a370696d1bc040f7562b",
+        "data_audit.json": "803b340a708fe4743271478915ac4cfb37ebf632fe5b5debbdcd91a0e3c8ec30",
+        "articles.csv.gz": "9b660d3a2c9e3b3365904c827e5a084b57c4e7507c696749d4dd2d5edc8b080e",
+        "features/article_index.csv": "9b478d18b0d6ee2e6edf265e0aff418134583231a5fca0c08876b9aa4c1aa7e9",
+        "features/tfidf_smooth_l2.npz": "f386f83f83d0d9d40a481a2270145a82eef283e109131b09f160e3f387531cf0",
+        "G01/edges.csv.gz": "3d32058b4a2cd74c682a9b7aa9b4187c01db12f8a25d13328cc31da66b3302c4",
+        "G03/mentions.csv.gz": "4e8546a75612527311c53a3b14ea57753a4be14af85012b6ddace8df30b8b76c",
+        "G03/evidence.csv.gz": "c82e365cec1630374ccb5f4508407cd82dee3d0993a5370b587ee367fe869f18",
+        "G04/edges.csv.gz": "a0dc1c670434cf7d207cf01de6371d2142a6c838db3178e39db1da3de4ca2ad2",
+        "G05/nodes.csv.gz": "56da3d8403c4a1143412f8a758f7c1ee8dae5c7786520274ce60451cd2fba523",
+        "G05/edges.csv.gz": "5737f07edfa2abff85754c98ffad618ecc3e61d373785fb9c7b4cae4740f7474"
+      }
+    },
+    "jerusalem_balanced": {
+      "run_dir": "outputs\\run-jerusalem-balanced",
+      "input_sha256": {
+        "run_manifest.json": "8d917cdfd89b937c76e487e7942ec4b51e1d4b73e17cba99ed42f0b26b5ba03b",
+        "config_used.json": "8e53df14d3e54e208ed2f4a6f0d15a0b040d8a13d98e1483e91e837090d93749",
+        "entity_rules_used.json": "5d0de626b8ee541702e1fbe59473a7dbe7e0bb321034a370696d1bc040f7562b",
+        "data_audit.json": "2a04ce9c0c689887e8747a329bd9a785c3bf45281e7152741d72d50f2131b0a6",
+        "articles.csv.gz": "fc7cb00d207193d62193f1d5907b84b490b286371109e2e969793b5f00fbc23c",
+        "features/article_index.csv": "b45be4466cbcc0a2ab9561b4f27cef2fac9c557c24df2217c657df48943e980c",
+        "features/tfidf_smooth_l2.npz": "e99f12bfeff2bd23dfb144934e70d8f81631afbac77bdb071c682dbc2f5acaa9",
+        "G01/edges.csv.gz": "178be8cbc936ce05f998fbb8a8956f943cf471ad8c33c4a22454ba897243a9bf",
+        "G03/mentions.csv.gz": "73a774829c3af932afb71e59c9531574c04aaa0a1b20087bc7aeb89a0cb7a295",
+        "G03/evidence.csv.gz": "771118d34389bf411ed06c77cab67fc53cb74a23db5efb5c654f736981f0f7dd",
+        "G04/edges.csv.gz": "c97b49942564b5edb166967d1f9a302e4e31ec6e32edc45ae3b2e926faa5dc4e",
+        "G05/nodes.csv.gz": "4e880e58d1706da8b3c67df8f47280480858f29e870cae6ccb948f0cbcc6b83c",
+        "G05/edges.csv.gz": "91efa8ded7bbbe37936ff8aef4a537b2537e95d0cce85fd328a39ad8c5fd20e4"
+      }
+    }
+  },
+  "max_documents": 1000
+}

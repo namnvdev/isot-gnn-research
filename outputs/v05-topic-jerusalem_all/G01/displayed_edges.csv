@@ -1,0 +1,8 @@
+source,target,relation,weight,evidence_count
+T001362::aviv,T001362::jerusalem,cooccurs,1,1
+T001362::embassy,T001362::jerusalem,cooccurs,2,2
+T001362::interview,T001362::jerusalem,cooccurs,2,2
+T001362::interview,T001362::said,cooccurs,1,1
+T001362::jerusalem,T001362::june,cooccurs,1,1
+T001362::jerusalem,T001362::promise,cooccurs,1,1
+T001362::jerusalem,T001362::said,cooccurs,1,1

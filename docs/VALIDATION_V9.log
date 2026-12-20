@@ -1,0 +1,27 @@
+test_document_limit (test_analysis.AnalysisTests.test_document_limit) ... ok
+test_pca_identity (test_analysis.AnalysisTests.test_pca_identity) ... ok
+test_random_baseline (test_analysis.AnalysisTests.test_random_baseline) ... ok
+test_tied_neighbors_exclude_self_and_zero (test_analysis.AnalysisTests.test_tied_neighbors_exclude_self_and_zero) ... ok
+test_v9_jerusalem (test_analysis.AnalysisTests.test_v9_jerusalem) ... ok
+test_v9_results (test_analysis.AnalysisTests.test_v9_results) ... ok
+test_zero_vector_and_normalization (test_analysis.AnalysisTests.test_zero_vector_and_normalization) ... ok
+test_entities (test_core.CoreTests.test_entities) ... ok
+test_export (test_core.CoreTests.test_export) ... ok
+test_knn_symmetry_tie (test_core.CoreTests.test_knn_symmetry_tie) ... ok
+test_pmi_windows (test_core.CoreTests.test_pmi_windows) ... ok
+test_tokenization (test_core.CoreTests.test_tokenization) ... ok
+test_two_tfidf_variants (test_core.CoreTests.test_two_tfidf_variants) ... ok
+test_g02_matches_v7 (test_outputs.RealSampleTests.test_g02_matches_v7) ... ok
+test_graph_integrity (test_outputs.RealSampleTests.test_graph_integrity) ... ok
+test_predicate_from_real_title (test_outputs.RealSampleTests.test_predicate_from_real_title) ... ok
+test_textgcn_matches_v7 (test_outputs.RealSampleTests.test_textgcn_matches_v7) ... ok
+test_decimal_and_localized_relation (test_visualization.VisualizationTests.test_decimal_and_localized_relation) ... ok
+test_nested_group_config (test_visualization.VisualizationTests.test_nested_group_config) ... ok
+test_render_existing_custom_svg (test_visualization.VisualizationTests.test_render_existing_custom_svg) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.748s
+
+OK
+
+Verified: default V9 labels/cosine; custom rendering matches numerical results byte-for-byte; rebuilt 6 Jerusalem articles from raw ISOT ZIP and compared all five similarity matrices.

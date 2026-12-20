@@ -1,0 +1,14 @@
+{
+  "font_family":"DejaVu Sans",
+  "figsize":[11,5.6],
+  "dpi":300,
+  "formats":["png","svg"],
+  "title":"So sánh mức độ cùng nhãn của bài gần nhất",
+  "panel_titles":["Tỷ lệ tổng thể","Trung bình theo hai nhãn"],
+  "xlabel":"Tỷ lệ (%)",
+  "profiles":[
+    {"id":"jerusalem_all","label":"Jerusalem – 484 bài","color":"#245888"},
+    {"id":"jerusalem_balanced","label":"Jerusalem – 122 bài cân bằng","color":"#2b805a"},
+    {"id":"pilot","label":"ISOT – 300 bài nhiều chủ đề","color":"#b36d27"}
+  ]
+}

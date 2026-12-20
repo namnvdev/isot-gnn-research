@@ -1,0 +1,28 @@
+{
+  "nodes": 49,
+  "nonloop_edges": 1888,
+  "self_loops": 0,
+  "edge_rows": 1888,
+  "directed": true,
+  "node_types": {
+    "entity": 49
+  },
+  "edge_types": {
+    "co_mentioned": 1884,
+    "warns": 2,
+    "condemns": 1,
+    "recognizes": 1
+  },
+  "mean_degree_or_outdegree": 38.53061224489796,
+  "density_simple_nonloop": null,
+  "weak_components": 1,
+  "largest_weak_component": 49,
+  "isolated_nodes_nonloop": 0,
+  "labeled_doc_edges": 0,
+  "same_label_edges": 0,
+  "edge_homophily": null,
+  "nonloop_mean_weight": 14.87447033898305,
+  "nonloop_min_weight": 1.0,
+  "nonloop_max_weight": 394.0,
+  "build_export_seconds": 0.0102
+}

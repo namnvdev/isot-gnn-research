@@ -1,0 +1,203 @@
+{
+  "profile": "jerusalem",
+  "graph": "G02",
+  "displayed_nodes": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+  ],
+  "displayed_edge_groups": 9,
+  "effective_config": {
+    "title": "{code} — {graph_name}",
+    "subtitle": "{profile_label}: {nodes} nút; {edges} nhóm cạnh hiển thị",
+    "show_title": false,
+    "show_subtitle": false,
+    "show_notes": false,
+    "show_legend": false,
+    "profile_labels": {
+      "jerusalem": "Nhóm tin Jerusalem",
+      "pilot": "Mẫu thăm dò ISOT",
+      "full": "ISOT sau tiền xử lý",
+      "jerusalem_all": "Jerusalem toàn bộ sau làm sạch",
+      "jerusalem_balanced": "Jerusalem cân bằng nhãn"
+    },
+    "graph_names": {
+      "G01": "Đồ thị đồng xuất hiện từ",
+      "G02": "Đồ thị tương đồng bài báo",
+      "G03": "Đồ thị thực thể và quan hệ ứng viên",
+      "G04": "Đồ thị dị thể",
+      "G05": "Đồ thị toàn ngữ liệu TextGCN"
+    },
+    "type_labels": {
+      "article": "Bài báo",
+      "word": "Từ",
+      "entity": "Thực thể"
+    },
+    "relation_labels": {
+      "cooccurs": "Đồng xuất hiện",
+      "cosine_knn": "Tương đồng",
+      "co_mentioned": "Đồng nhắc",
+      "contains": "Chứa từ",
+      "contains_inverse": "Thuộc bài",
+      "mentions": "Nhắc đến",
+      "mentions_inverse": "Được nhắc bởi",
+      "tfidf": "TF-IDF",
+      "ppmi": "PMI dương",
+      "self_loop": "Tự nối",
+      "warn": "Cảnh báo",
+      "warns": "Cảnh báo",
+      "warned": "Cảnh báo",
+      "recognizes": "Công nhận",
+      "recognize": "Công nhận",
+      "recognized": "Công nhận",
+      "recognising": "Công nhận",
+      "recognizing": "Công nhận",
+      "support": "Ủng hộ",
+      "supports": "Ủng hộ",
+      "supported": "Ủng hộ",
+      "oppose": "Phản đối",
+      "opposes": "Phản đối",
+      "opposed": "Phản đối",
+      "condemn": "Lên án",
+      "condemns": "Lên án",
+      "condemned": "Lên án"
+    },
+    "notes": "Trọng số là độ tương đồng cosine của vectơ TF-IDF; không phải hệ số chú ý.",
+    "empty_message": "Không có nút trong vùng hiển thị.",
+    "font_family": "DejaVu Sans",
+    "title_fontsize": 12,
+    "subtitle_fontsize": 10,
+    "node_fontsize": 12,
+    "edge_fontsize": 10,
+    "note_fontsize": 10,
+    "legend_fontsize": 10,
+    "title_color": "#183652",
+    "text_color": "#34495e",
+    "background": "#ffffff",
+    "node_text_color": "#ffffff",
+    "node_border_color": "#ffffff",
+    "node_colors": {
+      "article": "#245888",
+      "word": "#2b805a",
+      "entity": "#b36d27"
+    },
+    "relation_colors": {},
+    "edge_color": "#8d99a6",
+    "edge_width": 1.35,
+    "arrow_size": 14,
+    "edge_shrink": 16,
+    "node_box": "round,pad=0.28",
+    "max_label_length": 36,
+    "figsize": [
+      5.6,
+      3.8
+    ],
+    "dpi": 300,
+    "formats": [
+      "png",
+      "svg"
+    ],
+    "filename": "preview",
+    "layout": "circle",
+    "margin": 0.24,
+    "max_auto_nodes": 10,
+    "max_edge_labels": 30,
+    "edge_label_mode": "auto",
+    "weight_format": ".3g",
+    "decimal_separator": ",",
+    "hide_self_loops": true,
+    "hide_inverse_edges": true,
+    "collapse_co_mentions": true,
+    "selected_nodes": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "node_labels": {
+      "D1": "D1",
+      "D2": "D2",
+      "D3": "D3",
+      "D4": "D4",
+      "D5": "D5",
+      "D6": "D6"
+    },
+    "positions": {},
+    "edge_label_offsets": {},
+    "aspect": "auto",
+    "tight_crop": false,
+    "topic_view": {
+      "enabled": true,
+      "profiles": [
+        "jerusalem",
+        "jerusalem_all",
+        "jerusalem_balanced"
+      ],
+      "keyword": "Jerusalem",
+      "per_class": 3,
+      "word_neighbors": 6,
+      "words": [
+        "jerusalem",
+        "embassy",
+        "peace",
+        "israeli",
+        "capital",
+        "trump"
+      ],
+      "entities": [
+        "Jerusalem",
+        "Trump",
+        "Israel",
+        "EU"
+      ],
+      "article_ids_by_profile": {
+        "jerusalem_all": [
+          "T001362",
+          "T006211",
+          "T011965",
+          "F000033",
+          "F009257",
+          "F009261"
+        ],
+        "jerusalem_balanced": [
+          "T001362",
+          "T006211",
+          "T011965",
+          "F000033",
+          "F009257",
+          "F009261"
+        ]
+      },
+      "g01_subtitle": "Bài {anchor}: lân cận từ Jerusalem"
+    },
+    "topic_article_ids": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "topic_article_titles": {
+      "D1": "EU warns Trump against recognizing Jerusalem as Israeli capital",
+      "D2": "Trump delays announcement on whether U.S. embassy to be moved to Jerusalem",
+      "D3": "Trump weighs recognizing Jerusalem as Israel's capital: officials",
+      "D4": "Trump Only Cares About Trump; Why He Is Recognizing Jerusalem Today",
+      "D5": "WATCH: 3 PRESIDENTS Before Trump Promised To Move U.S. Embassy To Jerusalem",
+      "D6": "WHY TRUMP IS RIGHT To Recognize Jerusalem As Israel’s Capital"
+    },
+    "topic_displayed_article_ids": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+test_entities (test_core.CoreTests.test_entities) ... ok
+test_export (test_core.CoreTests.test_export) ... ok
+test_knn_symmetry_tie (test_core.CoreTests.test_knn_symmetry_tie) ... ok
+test_pmi_windows (test_core.CoreTests.test_pmi_windows) ... ok
+test_tokenization (test_core.CoreTests.test_tokenization) ... ok
+test_two_tfidf_variants (test_core.CoreTests.test_two_tfidf_variants) ... ok
+test_g02_matches_v7 (test_outputs.RealSampleTests.test_g02_matches_v7) ... ok
+test_graph_integrity (test_outputs.RealSampleTests.test_graph_integrity) ... ok
+test_predicate_from_real_title (test_outputs.RealSampleTests.test_predicate_from_real_title) ... ok
+test_textgcn_matches_v7 (test_outputs.RealSampleTests.test_textgcn_matches_v7) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.162s
+
+OK

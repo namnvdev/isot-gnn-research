@@ -1,0 +1,30 @@
+{
+  "nodes": 4255,
+  "nonloop_edges": 86874,
+  "self_loops": 0,
+  "edge_rows": 86874,
+  "directed": true,
+  "node_types": {
+    "article": 484,
+    "word": 3722,
+    "entity": 49
+  },
+  "edge_types": {
+    "contains": 39949,
+    "contains_inverse": 39949,
+    "mentions": 3488,
+    "mentions_inverse": 3488
+  },
+  "mean_degree_or_outdegree": 20.416921269095184,
+  "density_simple_nonloop": null,
+  "weak_components": 1,
+  "largest_weak_component": 4255,
+  "isolated_nodes_nonloop": 0,
+  "labeled_doc_edges": 0,
+  "same_label_edges": 0,
+  "edge_homophily": null,
+  "nonloop_mean_weight": 1.0,
+  "nonloop_min_weight": 1.0,
+  "nonloop_max_weight": 1.0,
+  "build_export_seconds": 0.467
+}

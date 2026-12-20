@@ -1,0 +1,212 @@
+{
+  "title": "{code} — {graph_name}",
+  "subtitle": "{profile_label}: {nodes} nodes; {edges} displayed edge groups",
+  "show_title": true,
+  "show_subtitle": true,
+  "show_notes": true,
+  "show_legend": true,
+  "profile_labels": {
+    "jerusalem": "Jerusalem news",
+    "pilot": "ISOT pilot",
+    "full": "ISOT cleaned corpus",
+    "jerusalem_all": "Jerusalem cleaned corpus",
+    "jerusalem_balanced": "Jerusalem balanced subset"
+  },
+  "graph_names": {
+    "G01": "Word co-occurrence graph",
+    "G02": "Document similarity graph",
+    "G03": "Entity graph and candidate relations",
+    "G04": "Heterogeneous graph",
+    "G05": "TextGCN corpus graph"
+  },
+  "type_labels": {
+    "article": "Article",
+    "word": "Word",
+    "entity": "Entity"
+  },
+  "relation_labels": {
+    "cooccurs": "cooccurs",
+    "cosine_knn": "cosine knn",
+    "co_mentioned": "co mentioned",
+    "contains": "contains",
+    "contains_inverse": "contains inverse",
+    "mentions": "mentions",
+    "mentions_inverse": "mentions inverse",
+    "tfidf": "tfidf",
+    "ppmi": "ppmi",
+    "self_loop": "self loop",
+    "warn": "warn",
+    "warns": "warns",
+    "warned": "warned",
+    "recognizes": "recognizes",
+    "recognize": "recognize",
+    "recognized": "recognized",
+    "recognising": "recognising",
+    "recognizing": "recognizing",
+    "support": "support",
+    "supports": "supports",
+    "supported": "supported",
+    "oppose": "oppose",
+    "opposes": "opposes",
+    "opposed": "opposed",
+    "condemn": "condemn",
+    "condemns": "condemns",
+    "condemned": "condemned"
+  },
+  "notes": "Subgraph from real data; no GNN training results.",
+  "empty_message": "No nodes in the selected view.",
+  "font_family": "DejaVu Sans",
+  "title_fontsize": 16,
+  "subtitle_fontsize": 12,
+  "node_fontsize": 11,
+  "edge_fontsize": 10,
+  "note_fontsize": 10,
+  "legend_fontsize": 10,
+  "title_color": "#183652",
+  "text_color": "#34495e",
+  "background": "#ffffff",
+  "node_text_color": "#ffffff",
+  "node_border_color": "#ffffff",
+  "node_colors": {
+    "article": "#245888",
+    "word": "#2b805a",
+    "entity": "#b36d27"
+  },
+  "relation_colors": {},
+  "edge_color": "#8d99a6",
+  "edge_width": 1.35,
+  "arrow_size": 14,
+  "edge_shrink": 22,
+  "node_box": "round,pad=0.48",
+  "max_label_length": 36,
+  "figsize": [
+    9,
+    6
+  ],
+  "dpi": 300,
+  "formats": [
+    "png",
+    "svg"
+  ],
+  "filename": "preview",
+  "layout": "circle",
+  "margin": 0.4,
+  "max_auto_nodes": 10,
+  "max_edge_labels": 30,
+  "edge_label_mode": "auto",
+  "weight_format": ".3g",
+  "decimal_separator": ".",
+  "hide_self_loops": true,
+  "hide_inverse_edges": true,
+  "collapse_co_mentions": true,
+  "selected_nodes": null,
+  "node_labels": {},
+  "positions": {},
+  "edge_label_offsets": {},
+  "groups": {
+    "G01": {
+      "notes": "Article subgraph; edge weights are word co-occurrence counts."
+    },
+    "G02": {
+      "notes": "TF-IDF cosine similarity, not learned attention.",
+      "node_labels": {
+        "D1": "D1 • EU warns",
+        "D2": "D2 • Embassy delay",
+        "D3": "D3 • Trump weighs",
+        "D4": "D4 • Trump cares",
+        "D5": "D5 • 3 presidents",
+        "D6": "D6 • Trump is right"
+      },
+      "node_fontsize": 9,
+      "margin": 0.65
+    },
+    "G03": {
+      "notes": "Gray: co-mention; labeled: candidate relation. No fact verification.",
+      "relation_colors": {
+        "co_mentioned": "#9aa5b1",
+        "warns": "#b36d27",
+        "recognizing": "#b36d27"
+      },
+      "hide_relation_labels": [
+        "co_mentioned"
+      ]
+    },
+    "G04": {
+      "notes": "Forward relations: contains (green), mentions (orange).",
+      "layout": "by_type",
+      "relation_colors": {
+        "contains": "#2b805a",
+        "mentions": "#b36d27",
+        "contains_inverse": "#2b805a",
+        "mentions_inverse": "#b36d27"
+      },
+      "hide_relation_labels": [
+        "contains",
+        "mentions"
+      ],
+      "legend_relations": {
+        "contains": "#2b805a",
+        "mentions": "#b36d27"
+      },
+      "margin": 0.55
+    },
+    "G05": {
+      "notes": "TF-IDF (blue), positive PMI (orange); first article TF-IDF labeled, all weights in CSV.",
+      "relation_colors": {
+        "tfidf": "#245888",
+        "ppmi": "#b36d27"
+      },
+      "legend_relations": {
+        "tfidf": "#245888",
+        "ppmi": "#b36d27"
+      },
+      "margin": 0.5
+    }
+  },
+  "aspect": "auto",
+  "tight_crop": false,
+  "topic_view": {
+    "enabled": true,
+    "profiles": [
+      "jerusalem",
+      "jerusalem_all",
+      "jerusalem_balanced"
+    ],
+    "keyword": "Jerusalem",
+    "per_class": 3,
+    "word_neighbors": 6,
+    "words": [
+      "jerusalem",
+      "embassy",
+      "peace",
+      "israeli",
+      "capital",
+      "trump"
+    ],
+    "entities": [
+      "Jerusalem",
+      "Trump",
+      "Israel",
+      "EU"
+    ],
+    "article_ids_by_profile": {
+      "jerusalem_all": [
+        "T001362",
+        "T006211",
+        "T011965",
+        "F000033",
+        "F009257",
+        "F009261"
+      ],
+      "jerusalem_balanced": [
+        "T001362",
+        "T006211",
+        "T011965",
+        "F000033",
+        "F009257",
+        "F009261"
+      ]
+    },
+    "g01_subtitle": "Article {anchor}: Jerusalem word neighbors"
+  }
+}

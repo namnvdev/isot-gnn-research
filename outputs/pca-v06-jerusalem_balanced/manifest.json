@@ -1,0 +1,301 @@
+{
+  "source_run": "outputs/jerusalem_balanced",
+  "input_sha256": {
+    "entity_rules_used.json": "9b51b80e512c4b094d9b135aff6e1ed58b07441bb3ac6d9c184038bfc09d2727",
+    "run_manifest.json": "b2533d54c6f5ed3d6f4162afdeca4964ac0b5ba37feb457b6ff3160e30fb0606",
+    "comparison.json": "411804a3fdb4c118b24da72f29675a130d63ca606aba8d76866c47e65ec0e6c1",
+    "data_audit.json": "77f58bd65a2281d0ede4dbfa8b710d4a62fd7a0a7b44d664c4302590093168b5",
+    "articles.csv.gz": "d6e7f5ec72e052ea17851fee6788d56d360a4b1e84c30e470759455b40b7ab56",
+    "comparison.csv": "24b8f96ff8742558a39df62256aefda2da57c533822b7ea541204e123da0e481",
+    "config_used.json": "092b20ee692577d76a188a2ffdf402f4d92d97a7c920f355c703b8c27aa84d40",
+    "G02/gcn_normalized.npz": "730bce45c5b8e02866d2dca8d05bf57eafbfa5f68cc62f7c40ec35744a14d8d0",
+    "G02/nodes.csv.gz": "a0dfa851df003bb76813737f6689e02db94e925683dcc1449b1f7bc66e08cdd6",
+    "G02/edges.csv.gz": "8cb90c9f0ece5b4ab39da87e9dceb40300eab301279edd52c655f462c2d341d8",
+    "G02/stats.json": "90dbc11870cfc9c0cff191c86bc3167d169ac8385f5c9191a2893bf6030f767a",
+    "G02/visualization_used.json": "b192ddb6c37f8fb725a2e79109e2f8f323dfb5f5f0bbce6aa685471385493feb",
+    "G02/adjacency_binary.npz": "0ca9cbac215d44c4f4b9e4393ffcbca94ecb57931358090117a7a929e3671f08",
+    "G04/nodes.csv.gz": "a3e82508c67ae52f0e37f63be494a808be11ef2ad014efabd2a34a60179ffff6",
+    "G04/edges.csv.gz": "b8e5a478f8d48a92749369a5f2e6726a97cc9fad4d1aec425e1e6483213918e9",
+    "G04/stats.json": "fe4cdd94f7c10436ce8ac00adbf0da884f5a72a24c8aa2c39735e9acff2630b8",
+    "G04/visualization_used.json": "fc96ec32709abc7d10d5a68a121a75d8783cea65a795136a96b86b9d5d6611c8",
+    "G05/pmi_stats.json": "bab0a10b1ed0aa3cc668dec4c25c6794ad7760e0bd240025943851d74d836e93",
+    "G05/nodes.csv.gz": "338fd075afa175918ccacd384d3acbc0b2aeb6b6fcf779f2ddcaa4cc6293b79e",
+    "G05/edges.csv.gz": "e5d31f2f0079b0f409cf3083d5ecda79f4ccaf951a35ef74619f6f06c0d4257a",
+    "G05/stats.json": "1779253a0ae043adcb02fa633afe50d26d101e00e99b54c3ec53cfdf14761962",
+    "G05/visualization_used.json": "dcdb9004160f5ff0006383ac485a89df2d37591e7efd39ae989400b80a6bf5d9",
+    "G01/per_document.csv.gz": "fa879643edd6218cd73fd9adcf698b66c0c26c946a8e9dd426a538ca7361c0d7",
+    "G01/nodes.csv.gz": "c5530bf9558e17b74af8eeb3f43bee1f595e8b4e3963341ad75716d04b3fbabf",
+    "G01/edges.csv.gz": "1c6a9dab0b84b8409f8ad8c4d71c4a26604e156c782b70c0d7ae59a0ce355d87",
+    "G01/stats.json": "a7b15cadc1be4eba045d755bd8d95894cb99883370d78371a7e9a72f543f7af8",
+    "G01/visualization_used.json": "1c9760f57f2091e393398e4d7957adddb123799eb67ac635fa49805a3d814129",
+    "features/vocabulary.csv": "41960dcfd3a7590f0605314f1486c2796a5c00910365fcb97d4dca793fcffc80",
+    "features/tfidf_raw.npz": "465b7a71ff4e517351aad56e90ba7dc2d7cea58e4ed0748aedd96a157bc70507",
+    "features/tf.npz": "198a813e1327633f2d557725be82876dce4f076dd61b87c6350f846b13356b7b",
+    "features/tfidf_smooth_l2.npz": "1c6b18b54b8588a59795246d0919d92573fc8308b08fe37dbf59d7e87da6fb83",
+    "features/article_index.csv": "b45be4466cbcc0a2ab9561b4f27cef2fac9c557c24df2217c657df48943e980c",
+    "G03/mentions.csv.gz": "8255604c45ecd02c5c113d259dd3af66ffed1578d7f3dbb4dae648f58460314b",
+    "G03/nodes.csv.gz": "0e980b371cbcd73dce6290d7ae66c13dfafdc8968bae499214e7488c00878450",
+    "G03/edges.csv.gz": "7d9faf78d4df49d89e1bb29b50b514d12cf666d73bfddb53e9645f638f0f253e",
+    "G03/evidence.csv.gz": "75eafae87652d9076662b333b78b00f78f84ba6f2fb6960772615b8d36c4784f",
+    "G03/stats.json": "dac0c6b0880c87fb7d0894222382c327aa76a1ecb7a279f5c6d0bd6b500a3ae9",
+    "G03/visualization_used.json": "9bce7ca50f3cac174e0b879d7a118d89d632149d73083faacd0fee6e4191b096"
+  },
+  "visual_config": {
+    "title": "{code} — {graph_name}",
+    "subtitle": "{profile_label}: {nodes} nút; {edges} nhóm cạnh hiển thị",
+    "show_title": true,
+    "show_subtitle": true,
+    "show_notes": true,
+    "show_legend": true,
+    "profile_labels": {
+      "jerusalem": "Nhóm tin Jerusalem",
+      "pilot": "Mẫu thăm dò ISOT",
+      "full": "ISOT sau tiền xử lý",
+      "jerusalem_all": "Jerusalem toàn bộ sau làm sạch",
+      "jerusalem_balanced": "Jerusalem cân bằng nhãn"
+    },
+    "graph_names": {
+      "G01": "Đồ thị đồng xuất hiện từ",
+      "G02": "Đồ thị tương đồng bài báo",
+      "G03": "Đồ thị thực thể và quan hệ ứng viên",
+      "G04": "Đồ thị dị thể",
+      "G05": "Đồ thị toàn ngữ liệu TextGCN"
+    },
+    "type_labels": {
+      "article": "Bài báo",
+      "word": "Từ",
+      "entity": "Thực thể"
+    },
+    "relation_labels": {
+      "cooccurs": "Đồng xuất hiện",
+      "cosine_knn": "Tương đồng",
+      "co_mentioned": "Đồng nhắc",
+      "contains": "Chứa từ",
+      "contains_inverse": "Thuộc bài",
+      "mentions": "Nhắc đến",
+      "mentions_inverse": "Được nhắc bởi",
+      "tfidf": "TF-IDF",
+      "ppmi": "PMI dương",
+      "self_loop": "Tự nối",
+      "warn": "Cảnh báo",
+      "warns": "Cảnh báo",
+      "warned": "Cảnh báo",
+      "recognizes": "Công nhận",
+      "recognize": "Công nhận",
+      "recognized": "Công nhận",
+      "recognising": "Công nhận",
+      "recognizing": "Công nhận",
+      "support": "Ủng hộ",
+      "supports": "Ủng hộ",
+      "supported": "Ủng hộ",
+      "oppose": "Phản đối",
+      "opposes": "Phản đối",
+      "opposed": "Phản đối",
+      "condemn": "Lên án",
+      "condemns": "Lên án",
+      "condemned": "Lên án"
+    },
+    "notes": "Đồ thị con từ dữ liệu thực; không phải kết quả huấn luyện GNN.",
+    "empty_message": "Không có nút trong vùng hiển thị.",
+    "font_family": "DejaVu Sans",
+    "title_fontsize": 16,
+    "subtitle_fontsize": 12,
+    "node_fontsize": 11,
+    "edge_fontsize": 10,
+    "note_fontsize": 10,
+    "legend_fontsize": 10,
+    "title_color": "#183652",
+    "text_color": "#34495e",
+    "background": "#ffffff",
+    "node_text_color": "#ffffff",
+    "node_border_color": "#ffffff",
+    "node_colors": {
+      "article": "#245888",
+      "word": "#2b805a",
+      "entity": "#b36d27"
+    },
+    "relation_colors": {},
+    "edge_color": "#8d99a6",
+    "edge_width": 1.35,
+    "arrow_size": 14,
+    "edge_shrink": 22,
+    "node_box": "round,pad=0.48",
+    "max_label_length": 36,
+    "figsize": [
+      9,
+      6
+    ],
+    "dpi": 300,
+    "formats": [
+      "png",
+      "svg"
+    ],
+    "filename": "preview",
+    "layout": "circle",
+    "margin": 0.4,
+    "max_auto_nodes": 10,
+    "max_edge_labels": 30,
+    "edge_label_mode": "auto",
+    "weight_format": ".3g",
+    "decimal_separator": ",",
+    "hide_self_loops": true,
+    "hide_inverse_edges": true,
+    "collapse_co_mentions": true,
+    "selected_nodes": null,
+    "node_labels": {},
+    "positions": {},
+    "edge_label_offsets": {},
+    "groups": {
+      "G01": {
+        "notes": "Đồ thị con của bài báo; trọng số là số lần hai từ đồng xuất hiện."
+      },
+      "G02": {
+        "notes": "Trọng số là độ tương đồng cosine của vectơ TF-IDF; không phải hệ số chú ý.",
+        "node_labels": {
+          "D1": "D1 – EU cảnh báo",
+          "D2": "D2 – Hoãn dời sứ quán",
+          "D3": "D3 – Cân nhắc công nhận",
+          "D4": "D4 – Quan điểm Trump",
+          "D5": "D5 – Ba tổng thống",
+          "D6": "D6 – Ủng hộ Trump"
+        },
+        "node_fontsize": 9,
+        "margin": 0.65
+      },
+      "G03": {
+        "notes": "Cạnh xám: đồng nhắc; cạnh có nhãn: quan hệ ứng viên. Chưa xác minh sự kiện.",
+        "relation_colors": {
+          "co_mentioned": "#9aa5b1",
+          "warns": "#b36d27",
+          "recognizing": "#b36d27"
+        },
+        "hide_relation_labels": [
+          "co_mentioned"
+        ]
+      },
+      "G04": {
+        "notes": "Quan hệ thuận: chứa từ (xanh) và nhắc đến thực thể (cam).",
+        "layout": "by_type",
+        "relation_colors": {
+          "contains": "#2b805a",
+          "mentions": "#b36d27",
+          "contains_inverse": "#2b805a",
+          "mentions_inverse": "#b36d27"
+        },
+        "hide_relation_labels": [
+          "contains",
+          "mentions"
+        ],
+        "legend_relations": {
+          "contains": "#2b805a",
+          "mentions": "#b36d27"
+        },
+        "margin": 0.55
+      },
+      "G05": {
+        "notes": "TF-IDF (xanh), PMI dương (cam); ghi số TF-IDF của bài đầu, các cạnh khác xem CSV.",
+        "relation_colors": {
+          "tfidf": "#245888",
+          "ppmi": "#b36d27"
+        },
+        "legend_relations": {
+          "tfidf": "#245888",
+          "ppmi": "#b36d27"
+        },
+        "margin": 0.5
+      }
+    },
+    "aspect": "auto",
+    "tight_crop": false,
+    "topic_view": {
+      "enabled": true,
+      "profiles": [
+        "jerusalem",
+        "jerusalem_all",
+        "jerusalem_balanced"
+      ],
+      "keyword": "Jerusalem",
+      "per_class": 3,
+      "word_neighbors": 6,
+      "words": [
+        "jerusalem",
+        "embassy",
+        "peace",
+        "israeli",
+        "capital",
+        "trump"
+      ],
+      "entities": [
+        "Jerusalem",
+        "Trump",
+        "Israel",
+        "EU"
+      ],
+      "article_ids_by_profile": {
+        "jerusalem_all": [
+          "T001362",
+          "T006211",
+          "T011965",
+          "F000033",
+          "F009257",
+          "F009261"
+        ],
+        "jerusalem_balanced": [
+          "T001362",
+          "T006211",
+          "T011965",
+          "F000033",
+          "F009257",
+          "F009261"
+        ]
+      },
+      "g01_subtitle": "Bài {anchor}: lân cận từ Jerusalem"
+    }
+  },
+  "pca_config": {
+    "font_family": "DejaVu Sans",
+    "dpi": 220,
+    "formats": [
+      "png",
+      "svg"
+    ],
+    "figure_size": [
+      12,
+      8
+    ],
+    "point_size": 30,
+    "comparison_show_ids": false,
+    "point_alpha": 0.6,
+    "top_features": 9,
+    "label_names": {
+      "0": "Tin giả (Fake)",
+      "1": "Tin thật (True)"
+    },
+    "label_colors": {
+      "0": "#bd514c",
+      "1": "#25826d"
+    },
+    "titles": {
+      "G01": "Đồng xuất hiện từ",
+      "G02": "Tương đồng bài báo",
+      "G03": "Thực thể và quan hệ ứng viên",
+      "G04": "Bài báo – từ – thực thể",
+      "G05": "TextGCN: TF-IDF và PMI dương"
+    },
+    "feature_descriptions": {
+      "G01": "Số lần đồng xuất hiện của cặp từ trong từng bài",
+      "G02": "TF-IDF của từ trước khi lọc láng giềng k-NN",
+      "G03": "Thực thể và quan hệ ứng viên có bằng chứng trong bài (0/1)",
+      "G04": "Từ và thực thể kề với bài báo (0/1)",
+      "G05": "TF-IDF sau một bước lan truyền PPMI cố định"
+    },
+    "feature_axis": "Giá trị đặc trưng trước chuẩn hóa PCA",
+    "pca_title": "Phân bố toàn nhóm; khoanh các bài dùng minh họa",
+    "graph_title": "Đồ thị con minh họa (không phải toàn bộ đặc trưng)",
+    "feature_title": "Đặc trưng chủ đề và trọng số lớn của bài",
+    "footer": "PCA không dùng nhãn để chiếu; màu hiển thị nhãn gốc ISOT. Không huấn luyện GNN."
+  },
+  "scope": "descriptive, not GNN training",
+  "numpy": "2.3.5",
+  "figure_regeneration": "Rendered again from unchanged PCA numerical outputs"
+}

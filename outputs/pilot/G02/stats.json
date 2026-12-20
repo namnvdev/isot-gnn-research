@@ -1,0 +1,25 @@
+{
+  "nodes": 300,
+  "nonloop_edges": 691,
+  "self_loops": 0,
+  "edge_rows": 691,
+  "directed": false,
+  "node_types": {
+    "article": 300
+  },
+  "edge_types": {
+    "cosine_knn": 691
+  },
+  "mean_degree_or_outdegree": 4.6066666666666665,
+  "density_simple_nonloop": 0.01540691192865106,
+  "weak_components": 32,
+  "largest_weak_component": 265,
+  "isolated_nodes_nonloop": 28,
+  "labeled_doc_edges": 691,
+  "same_label_edges": 521,
+  "edge_homophily": 0.7539797395079595,
+  "nonloop_mean_weight": 0.22210553352178325,
+  "nonloop_min_weight": 0.15007263373948018,
+  "nonloop_max_weight": 0.5756626171100814,
+  "build_export_seconds": 0.0225
+}

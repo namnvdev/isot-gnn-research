@@ -1,0 +1,8 @@
+source,target,relation,weight,evidence_count
+E:EU,E:Israel,co_mentioned,1,1
+E:EU,E:Jerusalem,co_mentioned,1,1
+E:EU,E:Trump,co_mentioned,1,1
+E:EU,E:Trump,warns,1,1
+E:Israel,E:Jerusalem,co_mentioned,6,6
+E:Israel,E:Trump,co_mentioned,6,6
+E:Jerusalem,E:Trump,co_mentioned,6,6

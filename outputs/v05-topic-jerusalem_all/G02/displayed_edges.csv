@@ -1,0 +1,4 @@
+source,target,relation,weight,evidence_count
+F000033,F009257,cosine_knn,0.258377664801,1
+F000033,F009261,cosine_knn,0.259505868193,1
+F009257,F009261,cosine_knn,0.795281277711,1

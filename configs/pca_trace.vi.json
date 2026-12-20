@@ -1,0 +1,31 @@
+{
+  "font_family": "DejaVu Sans",
+  "dpi": 220,
+  "formats": ["png", "svg"],
+  "figure_size": [12, 8],
+  "point_size": 30,
+  "comparison_show_ids": false,
+  "point_alpha": 0.60,
+  "top_features": 9,
+  "label_names": {"0": "Tin giả (Fake)", "1": "Tin thật (True)"},
+  "label_colors": {"0": "#bd514c", "1": "#25826d"},
+  "titles": {
+    "G01": "Đồng xuất hiện từ",
+    "G02": "Tương đồng bài báo",
+    "G03": "Thực thể và quan hệ ứng viên",
+    "G04": "Bài báo – từ – thực thể",
+    "G05": "TextGCN: TF-IDF và PMI dương"
+  },
+  "feature_descriptions": {
+    "G01": "Số lần đồng xuất hiện của cặp từ trong từng bài",
+    "G02": "TF-IDF của từ trước khi lọc láng giềng k-NN",
+    "G03": "Thực thể và quan hệ ứng viên có bằng chứng trong bài (0/1)",
+    "G04": "Từ và thực thể kề với bài báo (0/1)",
+    "G05": "TF-IDF sau một bước lan truyền PPMI cố định"
+  },
+  "feature_axis": "Giá trị đặc trưng trước chuẩn hóa PCA",
+  "pca_title": "Phân bố toàn nhóm; khoanh các bài dùng minh họa",
+  "graph_title": "Đồ thị con minh họa (không phải toàn bộ đặc trưng)",
+  "feature_title": "Đặc trưng chủ đề và trọng số lớn của bài",
+  "footer": "PCA không dùng nhãn để chiếu; màu hiển thị nhãn gốc ISOT. Không huấn luyện GNN."
+}

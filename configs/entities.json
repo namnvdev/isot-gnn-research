@@ -1,0 +1,7 @@
+{
+  "Trump": "\\b(?:donald\\s+)?trump\\b",
+  "Jerusalem": "\\bjerusalem\\b",
+  "Israel": "\\bisrael(?:i|is)?\\b",
+  "US embassy": "\\b(?:u\\.?s\\.?\\s+)?embassy\\b",
+  "EU": "\\b(?:european union|eu)\\b"
+}

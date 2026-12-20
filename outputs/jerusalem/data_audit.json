@@ -1,0 +1,38 @@
+{
+  "True": {
+    "file": "True.csv.zip",
+    "sha256": "2c3fc1caffae18efc4f6b520f2e6d9849f0ffa443d3f37a8e391798b5c1ab502",
+    "rows": 21417,
+    "duplicate_rows": 206,
+    "duplicate_text": 225,
+    "blank_text": 1,
+    "null_cells": 0,
+    "subjects": {
+      "politicsNews": 11272,
+      "worldnews": 10145
+    }
+  },
+  "Fake": {
+    "file": "Fake.csv.zip",
+    "sha256": "3afa1a93288b22051f8807fa7ba8bbed51c5944977faa31eb8bb3fe02bb0d2e2",
+    "rows": 23481,
+    "duplicate_rows": 3,
+    "duplicate_text": 6026,
+    "blank_text": 630,
+    "null_cells": 0,
+    "subjects": {
+      "News": 9050,
+      "politics": 6841,
+      "left-news": 4459,
+      "Government News": 1570,
+      "US_News": 783,
+      "Middle-east": 778
+    }
+  },
+  "selected": {
+    "profile": "jerusalem",
+    "rows": 6,
+    "true": 3,
+    "fake": 3
+  }
+}

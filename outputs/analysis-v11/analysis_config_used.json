@@ -1,0 +1,92 @@
+{
+  "font_family": "DejaVu Sans",
+  "font_size": 11,
+  "title_font_size": 17,
+  "panel_title_font_size": 11,
+  "dpi": 300,
+  "formats": [
+    "png",
+    "svg"
+  ],
+  "label_names": {
+    "0": "Fake",
+    "1": "True"
+  },
+  "label_colors": {
+    "0": "#c75b55",
+    "1": "#278269"
+  },
+  "graph_names": {
+    "G01": "Cặp từ đồng xuất hiện",
+    "G02": "TF-IDF bài báo",
+    "G03": "Thực thể và quan hệ",
+    "G04": "Láng giềng từ và thực thể",
+    "G05": "TF-IDF + lan truyền PMI"
+  },
+  "bar_names": {
+    "G01": "Đồng xuất hiện",
+    "G02": "Tương đồng TF-IDF",
+    "G03": "Thực thể",
+    "G04": "Dị thể",
+    "G05": "TextGCN + PMI"
+  },
+  "bar_colors": {
+    "G01": "#4e8495",
+    "G02": "#2c607d",
+    "G03": "#bc8a43",
+    "G04": "#448a76",
+    "G05": "#5063a0"
+  },
+  "heatmap": {
+    "title": "CÙNG {n} BÀI JERUSALEM — 5 CÁCH ĐO TƯƠNG ĐỒNG",
+    "figsize": [
+      14,
+      10.6
+    ],
+    "cmap": "YlGnBu",
+    "decimals": 2,
+    "cell_font_size": 10,
+    "show_values": true,
+    "show_labels": true,
+    "article_ids": null,
+    "colorbar_label": "Độ tương đồng cosine",
+    "note_title": "Cách đọc hình",
+    "note": "Mỗi ô là cosine giữa hai bài báo\ntheo đặc trưng rút từ từng biểu diễn.\n0 = không có đặc trưng chung\n1 = cùng hướng vectơ đặc trưng\n\nTrue/Fake: nhãn gốc của ISOT.\nG02 dùng cosine trước lọc k-NN.\nG03 dùng nguồn chứng cứ theo bài.\nG05 thêm một bước lan truyền PMI.\nKhông phải kết quả huấn luyện GNN."
+  },
+  "agreement": {
+    "title": "{n} bài ISOT — Tỷ lệ cùng nhãn với bài gần nhất",
+    "figsize": [
+      10,
+      6.2
+    ],
+    "decimals": 1,
+    "bar_height": 0.63,
+    "show_coverage": true,
+    "show_random_baseline": true,
+    "show_values": true,
+    "random_baseline_color": "#9c5b43",
+    "random_baseline_label": "Chọn ngẫu nhiên",
+    "xlabel": "Tỷ lệ trên các bài có ít nhất một ứng viên tương đồng dương\nĐiểm hòa được chia đều; loại chính bài đang xét; không phải Accuracy GNN."
+  },
+  "pca": {
+    "title": "Trực quan hóa {n} bài báo ISOT bằng PCA",
+    "figsize": [
+      12,
+      7.8
+    ],
+    "point_size": 18,
+    "alpha": 0.65,
+    "show_variance": true,
+    "show_grid": true,
+    "show_legend": true,
+    "note": "PCA trên vectơ chuẩn hóa L2.\nMàu chỉ dùng để hiển thị nhãn.\nTrục riêng cho từng biểu diễn;\nđiểm trùng nhau có thể che nhau.\nKhông đánh giá độ chính xác GNN."
+  },
+  "class_agreement": {
+    "title": "{n} bài ISOT — Tỷ lệ cùng nhãn theo từng lớp",
+    "figsize": [
+      11,
+      6
+    ],
+    "xlabel": "Điều kiện: bài có ứng viên cosine dương. Không phải recall phân loại GNN."
+  }
+}

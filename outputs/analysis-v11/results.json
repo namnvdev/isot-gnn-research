@@ -1,0 +1,530 @@
+{
+  "jerusalem": {
+    "graphs": {
+      "G01": {
+        "coverage": 6,
+        "total": 6,
+        "agreement": 0.8333333333333334,
+        "by_label": {
+          "0": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 1.0,
+            "random_baseline": 0.4
+          },
+          "1": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 0.6666666666666666,
+            "random_baseline": 0.4
+          }
+        },
+        "covered_random_baseline": 0.4000000000000001,
+        "macro_agreement": 0.8333333333333333
+      },
+      "G02": {
+        "coverage": 6,
+        "total": 6,
+        "agreement": 0.6666666666666666,
+        "by_label": {
+          "0": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 1.0,
+            "random_baseline": 0.4
+          },
+          "1": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 0.3333333333333333,
+            "random_baseline": 0.4
+          }
+        },
+        "covered_random_baseline": 0.4000000000000001,
+        "macro_agreement": 0.6666666666666666
+      },
+      "G03": {
+        "coverage": 6,
+        "total": 6,
+        "agreement": 0.39999999999999997,
+        "by_label": {
+          "0": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 0.5,
+            "random_baseline": 0.4
+          },
+          "1": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 0.3,
+            "random_baseline": 0.4
+          }
+        },
+        "covered_random_baseline": 0.4000000000000001,
+        "macro_agreement": 0.4
+      },
+      "G04": {
+        "coverage": 6,
+        "total": 6,
+        "agreement": 0.8333333333333334,
+        "by_label": {
+          "0": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 0.6666666666666666,
+            "random_baseline": 0.4
+          },
+          "1": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 1.0,
+            "random_baseline": 0.4
+          }
+        },
+        "covered_random_baseline": 0.4000000000000001,
+        "macro_agreement": 0.8333333333333333
+      },
+      "G05": {
+        "coverage": 6,
+        "total": 6,
+        "agreement": 1.0,
+        "by_label": {
+          "0": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 1.0,
+            "random_baseline": 0.4
+          },
+          "1": {
+            "total": 3,
+            "coverage": 3,
+            "agreement": 1.0,
+            "random_baseline": 0.4
+          }
+        },
+        "covered_random_baseline": 0.4000000000000001,
+        "macro_agreement": 1.0
+      }
+    },
+    "random_baseline": 0.4,
+    "pca_variance_percent": {
+      "G01": [
+        29.934471961607183,
+        23.463212849673944
+      ],
+      "G02": [
+        28.798043387397296,
+        25.251900826687674
+      ],
+      "G03": [
+        99.99999999999996,
+        4.4754248001619e-14
+      ],
+      "G04": [
+        31.88355243235517,
+        23.133019010507194
+      ],
+      "G05": [
+        28.621973898021132,
+        23.3116176135869
+      ]
+    }
+  },
+  "pilot": {
+    "graphs": {
+      "G01": {
+        "coverage": 300,
+        "total": 300,
+        "agreement": 0.8133333333333334,
+        "by_label": {
+          "0": {
+            "total": 150,
+            "coverage": 150,
+            "agreement": 0.8233333333333334,
+            "random_baseline": 0.4983277591973244
+          },
+          "1": {
+            "total": 150,
+            "coverage": 150,
+            "agreement": 0.8033333333333333,
+            "random_baseline": 0.4983277591973244
+          }
+        },
+        "covered_random_baseline": 0.49832775919732447,
+        "macro_agreement": 0.8133333333333334
+      },
+      "G02": {
+        "coverage": 300,
+        "total": 300,
+        "agreement": 0.73,
+        "by_label": {
+          "0": {
+            "total": 150,
+            "coverage": 150,
+            "agreement": 0.68,
+            "random_baseline": 0.4983277591973244
+          },
+          "1": {
+            "total": 150,
+            "coverage": 150,
+            "agreement": 0.78,
+            "random_baseline": 0.4983277591973244
+          }
+        },
+        "covered_random_baseline": 0.49832775919732447,
+        "macro_agreement": 0.73
+      },
+      "G03": {
+        "coverage": 252,
+        "total": 300,
+        "agreement": 0.6794907693717218,
+        "by_label": {
+          "0": {
+            "total": 150,
+            "coverage": 129,
+            "agreement": 0.7420198664384711,
+            "random_baseline": 0.4983277591973244
+          },
+          "1": {
+            "total": 150,
+            "coverage": 123,
+            "agreement": 0.613911472448058,
+            "random_baseline": 0.4983277591973244
+          }
+        },
+        "covered_random_baseline": 0.4983277591973244,
+        "macro_agreement": 0.6779656694432645
+      },
+      "G04": {
+        "coverage": 300,
+        "total": 300,
+        "agreement": 0.84,
+        "by_label": {
+          "0": {
+            "total": 150,
+            "coverage": 150,
+            "agreement": 0.7866666666666666,
+            "random_baseline": 0.4983277591973244
+          },
+          "1": {
+            "total": 150,
+            "coverage": 150,
+            "agreement": 0.8933333333333333,
+            "random_baseline": 0.4983277591973244
+          }
+        },
+        "covered_random_baseline": 0.49832775919732447,
+        "macro_agreement": 0.84
+      },
+      "G05": {
+        "coverage": 300,
+        "total": 300,
+        "agreement": 0.7866666666666666,
+        "by_label": {
+          "0": {
+            "total": 150,
+            "coverage": 150,
+            "agreement": 0.78,
+            "random_baseline": 0.4983277591973244
+          },
+          "1": {
+            "total": 150,
+            "coverage": 150,
+            "agreement": 0.7933333333333333,
+            "random_baseline": 0.4983277591973244
+          }
+        },
+        "covered_random_baseline": 0.49832775919732447,
+        "macro_agreement": 0.7866666666666666
+      }
+    },
+    "random_baseline": 0.4983277591973244,
+    "pca_variance_percent": {
+      "G01": [
+        1.2765554004178885,
+        0.8214908913490238
+      ],
+      "G02": [
+        2.0808701024648326,
+        1.2382022722002632
+      ],
+      "G03": [
+        11.21150937348457,
+        5.650200810104789
+      ],
+      "G04": [
+        2.1616335823698516,
+        1.4735060102883808
+      ],
+      "G05": [
+        4.374051556883868,
+        2.787558966680529
+      ]
+    }
+  },
+  "jerusalem_all": {
+    "graphs": {
+      "G01": {
+        "coverage": 484,
+        "total": 484,
+        "agreement": 0.8553719008264463,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.45901639344262296,
+            "random_baseline": 0.12422360248447205
+          },
+          "1": {
+            "total": 423,
+            "coverage": 423,
+            "agreement": 0.9125295508274232,
+            "random_baseline": 0.8737060041407867
+          }
+        },
+        "covered_random_baseline": 0.7792464452543504,
+        "macro_agreement": 0.6857729721350231
+      },
+      "G02": {
+        "coverage": 484,
+        "total": 484,
+        "agreement": 0.8987603305785123,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.5081967213114754,
+            "random_baseline": 0.12422360248447205
+          },
+          "1": {
+            "total": 423,
+            "coverage": 423,
+            "agreement": 0.9550827423167849,
+            "random_baseline": 0.8737060041407867
+          }
+        },
+        "covered_random_baseline": 0.7792464452543504,
+        "macro_agreement": 0.7316397318141301
+      },
+      "G03": {
+        "coverage": 484,
+        "total": 484,
+        "agreement": 0.8599462520950124,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.3146050670640834,
+            "random_baseline": 0.12422360248447205
+          },
+          "1": {
+            "total": 423,
+            "coverage": 423,
+            "agreement": 0.9385888343335151,
+            "random_baseline": 0.8737060041407867
+          }
+        },
+        "covered_random_baseline": 0.7792464452543504,
+        "macro_agreement": 0.6265969506987993
+      },
+      "G04": {
+        "coverage": 484,
+        "total": 484,
+        "agreement": 0.9214876033057852,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.4918032786885246,
+            "random_baseline": 0.12422360248447205
+          },
+          "1": {
+            "total": 423,
+            "coverage": 423,
+            "agreement": 0.983451536643026,
+            "random_baseline": 0.8737060041407867
+          }
+        },
+        "covered_random_baseline": 0.7792464452543504,
+        "macro_agreement": 0.7376274076657753
+      },
+      "G05": {
+        "coverage": 484,
+        "total": 484,
+        "agreement": 0.9070247933884298,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.7704918032786885,
+            "random_baseline": 0.12422360248447205
+          },
+          "1": {
+            "total": 423,
+            "coverage": 423,
+            "agreement": 0.9267139479905437,
+            "random_baseline": 0.8737060041407867
+          }
+        },
+        "covered_random_baseline": 0.7792464452543504,
+        "macro_agreement": 0.8486028756346161
+      }
+    },
+    "random_baseline": 0.7792464452543504,
+    "pca_variance_percent": {
+      "G01": [
+        2.2859094746450297,
+        1.5262903207337668
+      ],
+      "G02": [
+        2.3948336939563633,
+        1.8606480102188119
+      ],
+      "G03": [
+        9.865014495953531,
+        7.3083719393225355
+      ],
+      "G04": [
+        3.1128066367196996,
+        2.0719936804790016
+      ],
+      "G05": [
+        5.241985091918369,
+        4.281474490341107
+      ]
+    }
+  },
+  "jerusalem_balanced": {
+    "graphs": {
+      "G01": {
+        "coverage": 122,
+        "total": 122,
+        "agreement": 0.6721311475409836,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.7049180327868853,
+            "random_baseline": 0.49586776859504134
+          },
+          "1": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.639344262295082,
+            "random_baseline": 0.49586776859504134
+          }
+        },
+        "covered_random_baseline": 0.49586776859504134,
+        "macro_agreement": 0.6721311475409837
+      },
+      "G02": {
+        "coverage": 122,
+        "total": 122,
+        "agreement": 0.7786885245901639,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.8032786885245902,
+            "random_baseline": 0.49586776859504134
+          },
+          "1": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.7540983606557377,
+            "random_baseline": 0.49586776859504134
+          }
+        },
+        "covered_random_baseline": 0.49586776859504134,
+        "macro_agreement": 0.7786885245901639
+      },
+      "G03": {
+        "coverage": 122,
+        "total": 122,
+        "agreement": 0.7000000000000001,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.6786885245901639,
+            "random_baseline": 0.49586776859504134
+          },
+          "1": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.7213114754098361,
+            "random_baseline": 0.49586776859504134
+          }
+        },
+        "covered_random_baseline": 0.49586776859504134,
+        "macro_agreement": 0.7
+      },
+      "G04": {
+        "coverage": 122,
+        "total": 122,
+        "agreement": 0.8032786885245902,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.7049180327868853,
+            "random_baseline": 0.49586776859504134
+          },
+          "1": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.9016393442622951,
+            "random_baseline": 0.49586776859504134
+          }
+        },
+        "covered_random_baseline": 0.49586776859504134,
+        "macro_agreement": 0.8032786885245902
+      },
+      "G05": {
+        "coverage": 122,
+        "total": 122,
+        "agreement": 0.860655737704918,
+        "by_label": {
+          "0": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.9508196721311475,
+            "random_baseline": 0.49586776859504134
+          },
+          "1": {
+            "total": 61,
+            "coverage": 61,
+            "agreement": 0.7704918032786885,
+            "random_baseline": 0.49586776859504134
+          }
+        },
+        "covered_random_baseline": 0.49586776859504134,
+        "macro_agreement": 0.860655737704918
+      }
+    },
+    "random_baseline": 0.49586776859504134,
+    "pca_variance_percent": {
+      "G01": [
+        2.905713907064458,
+        2.0713503959298554
+      ],
+      "G02": [
+        3.1857942659249336,
+        2.6645755968765146
+      ],
+      "G03": [
+        10.497024657364587,
+        6.447523588260224
+      ],
+      "G04": [
+        3.8619683410192565,
+        2.54251904567034
+      ],
+      "G05": [
+        5.393264393828948,
+        4.169958705474598
+      ]
+    }
+  }
+}

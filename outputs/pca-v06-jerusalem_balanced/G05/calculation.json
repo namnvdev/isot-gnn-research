@@ -1,0 +1,37 @@
+{
+  "graph": "G05",
+  "anchor": "T001362",
+  "cohort": [
+    "T001362",
+    "T006211",
+    "T011965",
+    "F000033",
+    "F009257",
+    "F009261"
+  ],
+  "graph_shown": [
+    "T001362",
+    "F009257",
+    "F009261"
+  ],
+  "n": 122,
+  "d": 4000,
+  "lambda1": 4.247740994544422,
+  "lambda2": 3.284264083004943,
+  "sum_positive_eigenvalues": 78.76011047047405,
+  "PC1_percent": 5.393264393828948,
+  "PC2_percent": 4.169958705474598,
+  "coordinate_reconstruction_max_abs_error": 1.27675647831893e-15,
+  "example": {
+    "article_id": "T001362",
+    "u": [
+      -0.02413294968676391,
+      0.08337973537489145
+    ],
+    "PC": [
+      -0.0497381263657418,
+      0.15110524796721914
+    ]
+  },
+  "feature_description": "TF-IDF sau một bước lan truyền PPMI cố định"
+}

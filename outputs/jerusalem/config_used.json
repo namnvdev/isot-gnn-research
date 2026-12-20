@@ -1,0 +1,15 @@
+{
+  "profile": "jerusalem",
+  "seed": 2026,
+  "min_df": 1,
+  "max_vocab": null,
+  "max_words_per_doc": null,
+  "knn_k": 2,
+  "cosine_threshold": 0.15,
+  "knn_batch": 128,
+  "word_window": 2,
+  "pmi_window": 20,
+  "pmi_stride": 1,
+  "pmi_min_count": 1,
+  "entities_file": "entities.json"
+}

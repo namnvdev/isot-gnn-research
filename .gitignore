@@ -1,0 +1,37 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+*.py[cod]
+.pytest_cache/
+
+# Agent
+AGENTS.md
+.codex/
+.agents/
+.claude/
+.cursor/
+.github/copilot-instructions.md
+
+# Environment
+.env
+.env.*
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dữ liệu ISOT gốc
+data/True.csv
+data/Fake.csv
+data/True.csv.zip
+data/Fake.csv.zip
+
+# Kết quả chạy thử cá nhân
+outputs/run-*/
+outputs/my-*/
+outputs/custom-*/

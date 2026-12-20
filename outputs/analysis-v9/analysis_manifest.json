@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "scope": "descriptive V9; no GNN training or test performance",
+  "python": "3.12.16",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "lineage": {
+    "jerusalem": {
+      "run_dir": "outputs/jerusalem",
+      "input_sha256": {
+        "run_manifest.json": "5d89d6a51dba46be31af4648929b9dd28c898e77c84e9d1f0807ee56cf6e9b98",
+        "config_used.json": "f6be653b7aa3d9fb2d6e9fc2a8687311f5056d0b590478cfc3548cd577158117",
+        "entity_rules_used.json": "f2db18a2054a61ca5b44ade790dc02f89d2b74f42a1c48ffdc6f9bd2557dc053",
+        "data_audit.json": "92f16cada60c8babc7d5363ce34a391c8b9a704c949a5dad4f1b0f7e0906c91b",
+        "articles.csv.gz": "657dcb5f1e91befaba6ea4661c847446c284d49ec358e800256c2c3863d56da1",
+        "features/article_index.csv": "56238f4a544f6f428c2969e3ecc60020bf62dbd70d6a0f0157e343c7d9611645",
+        "features/tfidf_smooth_l2.npz": "f23a16fe990fbd06d03d81065b322cbdf209e5e997de95daad0a5bc4501099e0",
+        "G01/edges.csv.gz": "c8d60d799f0bc22b882b6defad21bc8e7bbdcb774da4bc34b2421a92f6457763",
+        "G03/mentions.csv.gz": "379a06ed0b9006c4acebd3c8c7fcb17867781c72bbbb53e87e973d7498d739ee",
+        "G03/evidence.csv.gz": "5b8153a9692e53abd8d3090aefca6d14a50ce4b91c3c58446b0cca32d9a03a8e",
+        "G04/edges.csv.gz": "c60ee052fa86080c5a351a5ad0f6bed0ff39843dbe647ed954e084c7065a811f",
+        "G05/nodes.csv.gz": "67b78ed26c6a52d1b441260b4ae78ae3322d0b8111c37a60b9c016fd09cb72c4",
+        "G05/edges.csv.gz": "c23d449d4b241d6feafe238cdb7cd42d85ea962cf33d14f1bc34052bd8ac53c8"
+      }
+    },
+    "pilot": {
+      "run_dir": "outputs/pilot",
+      "input_sha256": {
+        "run_manifest.json": "b3779bca7c18b5253566e0931b5dabdc0bce2447f233eb9526334cb4c39bef10",
+        "config_used.json": "c3d381cbdbc008701635a5112c996d9b6eaad4b606f45465c33ec3fe682797ec",
+        "entity_rules_used.json": "9b51b80e512c4b094d9b135aff6e1ed58b07441bb3ac6d9c184038bfc09d2727",
+        "data_audit.json": "c1c20149f5c9df02e31edb0278f9b1dfd714a043796ed0e57f8a60f92c425944",
+        "articles.csv.gz": "13b6735aecf587a2e7d9feadaf455e84fe7657cbde09c418ca1763ac38c0fd5d",
+        "features/article_index.csv": "fb72e1f4610e81234e101e059566af155fbf62d1fadf6e9af7e231c965590842",
+        "features/tfidf_smooth_l2.npz": "5e2168d7d25435a95ed622314b3d5da9b0a253ad4daf0d7f8ca1ebc886f47f82",
+        "G01/edges.csv.gz": "fb5dd97c3b02b58b4e1151514afead455cceb12bd7298c480763759f1ef1123c",
+        "G03/mentions.csv.gz": "c3aa3d156f8042eb2e7273ec4a3ae3302d571138db7bf361d493a2478cd7ce05",
+        "G03/evidence.csv.gz": "66d6637fc4961473f61e718b0ac39b4c7de076bcf1986426ba856b95878dc1b8",
+        "G04/edges.csv.gz": "889ba98d1960ecffa02ff737aa43084b0df0bb63e7875e7b236b1772431ba400",
+        "G05/nodes.csv.gz": "1562dec0bae689eb145098f2c6c1c403035c2a5052a60aa9143bf44d65aa197d",
+        "G05/edges.csv.gz": "850eb872b6775b51cd23214aa8f91a5d7eb522a2ef259e9fee64cd2ffcb4efcb"
+      }
+    }
+  },
+  "max_documents": 1000
+}

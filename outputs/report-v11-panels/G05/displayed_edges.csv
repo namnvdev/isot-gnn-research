@@ -1,0 +1,11 @@
+source,target,relation,weight,evidence_count
+D1,W:israeli,tfidf,0.810930216216,1
+D1,W:peace,tfidf,0.810930216216,1
+D3,W:embassy,tfidf,1.09392934076,1
+D3,W:israeli,tfidf,1.21639532432,1
+D3,W:peace,tfidf,1.62186043243,1
+D6,W:embassy,tfidf,1.64089401115,1
+D6,W:israeli,tfidf,2.02732554054,1
+D6,W:peace,tfidf,2.43279064865,1
+W:embassy,W:jerusalem,ppmi,0.295302471803,349
+W:israeli,W:peace,ppmi,0.500964495,74

@@ -1,0 +1,28 @@
+{
+  "nodes": 4300,
+  "nonloop_edges": 248216,
+  "self_loops": 4300,
+  "edge_rows": 252516,
+  "directed": false,
+  "node_types": {
+    "article": 300,
+    "word": 4000
+  },
+  "edge_types": {
+    "tfidf": 36047,
+    "ppmi": 212169,
+    "self_loop": 4300
+  },
+  "mean_degree_or_outdegree": 115.4493023255814,
+  "density_simple_nonloop": 0.026854920289737474,
+  "weak_components": 1,
+  "largest_weak_component": 4300,
+  "isolated_nodes_nonloop": 0,
+  "labeled_doc_edges": 0,
+  "same_label_edges": 0,
+  "edge_homophily": null,
+  "nonloop_mean_weight": 2.56722281232806,
+  "nonloop_min_weight": 6.875356661843107e-05,
+  "nonloop_max_weight": 86.3497622707262,
+  "build_export_seconds": 2.2777
+}

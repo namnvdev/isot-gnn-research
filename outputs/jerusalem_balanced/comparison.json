@@ -1,0 +1,141 @@
+[
+  {
+    "graph": "G01",
+    "nodes": 10787,
+    "nonloop_edges": 12476,
+    "self_loops": 0,
+    "edge_rows": 12476,
+    "directed": false,
+    "node_types": {
+      "word": 10787
+    },
+    "edge_types": {
+      "cooccurs": 12476
+    },
+    "mean_degree_or_outdegree": 2.3131547232780196,
+    "density_simple_nonloop": 0.00021445899529742442,
+    "weak_components": 1204,
+    "largest_weak_component": 100,
+    "isolated_nodes_nonloop": 718,
+    "labeled_doc_edges": 0,
+    "same_label_edges": 0,
+    "edge_homophily": null,
+    "nonloop_mean_weight": 1.1756973388906702,
+    "nonloop_min_weight": 1.0,
+    "nonloop_max_weight": 43.0,
+    "build_export_seconds": 0.1458
+  },
+  {
+    "graph": "G02",
+    "nodes": 122,
+    "nonloop_edges": 342,
+    "self_loops": 0,
+    "edge_rows": 342,
+    "directed": false,
+    "node_types": {
+      "article": 122
+    },
+    "edge_types": {
+      "cosine_knn": 342
+    },
+    "mean_degree_or_outdegree": 5.60655737704918,
+    "density_simple_nonloop": 0.046335184934290743,
+    "weak_components": 7,
+    "largest_weak_component": 114,
+    "isolated_nodes_nonloop": 4,
+    "labeled_doc_edges": 342,
+    "same_label_edges": 245,
+    "edge_homophily": 0.716374269005848,
+    "nonloop_mean_weight": 0.2451788052216991,
+    "nonloop_min_weight": 0.15018460278749496,
+    "nonloop_max_weight": 0.8390087255363767,
+    "build_export_seconds": 0.0089
+  },
+  {
+    "graph": "G03",
+    "nodes": 47,
+    "nonloop_edges": 1715,
+    "self_loops": 0,
+    "edge_rows": 1715,
+    "directed": true,
+    "node_types": {
+      "entity": 47
+    },
+    "edge_types": {
+      "co_mentioned": 1714,
+      "warns": 1
+    },
+    "mean_degree_or_outdegree": 36.48936170212766,
+    "density_simple_nonloop": null,
+    "weak_components": 1,
+    "largest_weak_component": 47,
+    "isolated_nodes_nonloop": 0,
+    "labeled_doc_edges": 0,
+    "same_label_edges": 0,
+    "edge_homophily": null,
+    "nonloop_mean_weight": 5.166763848396501,
+    "nonloop_min_weight": 1.0,
+    "nonloop_max_weight": 95.0,
+    "build_export_seconds": 0.0054
+  },
+  {
+    "graph": "G04",
+    "nodes": 3084,
+    "nonloop_edges": 23438,
+    "self_loops": 0,
+    "edge_rows": 23438,
+    "directed": true,
+    "node_types": {
+      "article": 122,
+      "word": 2915,
+      "entity": 47
+    },
+    "edge_types": {
+      "contains": 10787,
+      "contains_inverse": 10787,
+      "mentions": 932,
+      "mentions_inverse": 932
+    },
+    "mean_degree_or_outdegree": 7.599870298313878,
+    "density_simple_nonloop": null,
+    "weak_components": 1,
+    "largest_weak_component": 3084,
+    "isolated_nodes_nonloop": 0,
+    "labeled_doc_edges": 0,
+    "same_label_edges": 0,
+    "edge_homophily": null,
+    "nonloop_mean_weight": 1.0,
+    "nonloop_min_weight": 1.0,
+    "nonloop_max_weight": 1.0,
+    "build_export_seconds": 0.129
+  },
+  {
+    "graph": "G05",
+    "nodes": 4122,
+    "nonloop_edges": 180389,
+    "self_loops": 4122,
+    "edge_rows": 184511,
+    "directed": false,
+    "node_types": {
+      "article": 122,
+      "word": 4000
+    },
+    "edge_types": {
+      "tfidf": 22776,
+      "ppmi": 157613,
+      "self_loop": 4122
+    },
+    "mean_degree_or_outdegree": 87.52498786996604,
+    "density_simple_nonloop": 0.02123877405240622,
+    "weak_components": 1,
+    "largest_weak_component": 4122,
+    "isolated_nodes_nonloop": 0,
+    "labeled_doc_edges": 0,
+    "same_label_edges": 0,
+    "edge_homophily": null,
+    "nonloop_mean_weight": 2.6314924505898434,
+    "nonloop_min_weight": 0.0002404713249533496,
+    "nonloop_max_weight": 140.56165782116287,
+    "build_export_seconds": 1.3895
+  }
+]

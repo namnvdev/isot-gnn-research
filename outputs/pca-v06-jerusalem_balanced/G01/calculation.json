@@ -1,0 +1,35 @@
+{
+  "graph": "G01",
+  "anchor": "T001362",
+  "cohort": [
+    "T001362",
+    "T006211",
+    "T011965",
+    "F000033",
+    "F009257",
+    "F009261"
+  ],
+  "graph_shown": [
+    "T001362"
+  ],
+  "n": 122,
+  "d": 10195,
+  "lambda1": 3.4112907834329853,
+  "lambda2": 2.431753001462657,
+  "sum_positive_eigenvalues": 117.39940312566057,
+  "PC1_percent": 2.905713907064458,
+  "PC2_percent": 2.0713503959298554,
+  "coordinate_reconstruction_max_abs_error": 1.4432899320127035e-15,
+  "example": {
+    "article_id": "T001362",
+    "u": [
+      0.03077487463846842,
+      -0.0797443805364442
+    ],
+    "PC": [
+      0.0568402085813582,
+      -0.12435401706278179
+    ]
+  },
+  "feature_description": "Số lần đồng xuất hiện của cặp từ trong từng bài"
+}

@@ -1,0 +1,1239 @@
+{
+  "profile": "jerusalem_all",
+  "graph": "G03",
+  "displayed_nodes": [
+    "E:Israel",
+    "E:Jerusalem",
+    "E:Trump"
+  ],
+  "displayed_edge_groups": 3,
+  "effective_config": {
+    "title": "{code} — {graph_name}",
+    "subtitle": "{profile_label}: {nodes} nút; {edges} nhóm cạnh hiển thị",
+    "show_title": true,
+    "show_subtitle": true,
+    "show_notes": true,
+    "show_legend": true,
+    "profile_labels": {
+      "jerusalem": "Nhóm tin Jerusalem",
+      "pilot": "Mẫu thăm dò ISOT",
+      "full": "ISOT sau tiền xử lý",
+      "jerusalem_all": "Jerusalem toàn bộ sau làm sạch",
+      "jerusalem_balanced": "Jerusalem cân bằng nhãn"
+    },
+    "graph_names": {
+      "G01": "Đồ thị đồng xuất hiện từ",
+      "G02": "Đồ thị tương đồng bài báo",
+      "G03": "Đồ thị thực thể và quan hệ ứng viên",
+      "G04": "Đồ thị dị thể",
+      "G05": "Đồ thị toàn ngữ liệu TextGCN"
+    },
+    "type_labels": {
+      "article": "Bài báo",
+      "word": "Từ",
+      "entity": "Thực thể"
+    },
+    "relation_labels": {
+      "cooccurs": "Đồng xuất hiện",
+      "cosine_knn": "Tương đồng",
+      "co_mentioned": "Đồng nhắc",
+      "contains": "Chứa từ",
+      "contains_inverse": "Thuộc bài",
+      "mentions": "Nhắc đến",
+      "mentions_inverse": "Được nhắc bởi",
+      "tfidf": "TF-IDF",
+      "ppmi": "PMI dương",
+      "self_loop": "Tự nối",
+      "warn": "Cảnh báo",
+      "warns": "Cảnh báo",
+      "warned": "Cảnh báo",
+      "recognizes": "Công nhận",
+      "recognize": "Công nhận",
+      "recognized": "Công nhận",
+      "recognising": "Công nhận",
+      "recognizing": "Công nhận",
+      "support": "Ủng hộ",
+      "supports": "Ủng hộ",
+      "supported": "Ủng hộ",
+      "oppose": "Phản đối",
+      "opposes": "Phản đối",
+      "opposed": "Phản đối",
+      "condemn": "Lên án",
+      "condemns": "Lên án",
+      "condemned": "Lên án"
+    },
+    "notes": "Cạnh xám: đồng nhắc; cạnh có nhãn: quan hệ ứng viên. Chưa xác minh sự kiện.",
+    "empty_message": "Không có nút trong vùng hiển thị.",
+    "font_family": "DejaVu Sans",
+    "title_fontsize": 16,
+    "subtitle_fontsize": 12,
+    "node_fontsize": 11,
+    "edge_fontsize": 10,
+    "note_fontsize": 10,
+    "legend_fontsize": 10,
+    "title_color": "#183652",
+    "text_color": "#34495e",
+    "background": "#ffffff",
+    "node_text_color": "#ffffff",
+    "node_border_color": "#ffffff",
+    "node_colors": {
+      "article": "#245888",
+      "word": "#2b805a",
+      "entity": "#b36d27"
+    },
+    "relation_colors": {
+      "co_mentioned": "#9aa5b1",
+      "warns": "#b36d27",
+      "recognizing": "#b36d27"
+    },
+    "edge_color": "#8d99a6",
+    "edge_width": 1.35,
+    "arrow_size": 14,
+    "edge_shrink": 22,
+    "node_box": "round,pad=0.48",
+    "max_label_length": 36,
+    "figsize": [
+      9,
+      6
+    ],
+    "dpi": 300,
+    "formats": [
+      "png",
+      "svg"
+    ],
+    "filename": "preview",
+    "layout": "circle",
+    "margin": 0.4,
+    "max_auto_nodes": 10,
+    "max_edge_labels": 30,
+    "edge_label_mode": "auto",
+    "weight_format": ".3g",
+    "decimal_separator": ",",
+    "hide_self_loops": true,
+    "hide_inverse_edges": true,
+    "collapse_co_mentions": true,
+    "selected_nodes": [
+      "E:Jerusalem",
+      "E:Trump",
+      "E:Israel"
+    ],
+    "node_labels": {},
+    "positions": {},
+    "edge_label_offsets": {},
+    "aspect": "auto",
+    "tight_crop": false,
+    "topic_view": {
+      "enabled": true,
+      "profiles": [
+        "jerusalem",
+        "jerusalem_all",
+        "jerusalem_balanced"
+      ],
+      "keyword": "Jerusalem",
+      "per_class": 3,
+      "word_neighbors": 6,
+      "words": [
+        "jerusalem",
+        "embassy",
+        "peace",
+        "israeli",
+        "capital",
+        "trump"
+      ],
+      "entities": [
+        "Jerusalem",
+        "Trump",
+        "Israel",
+        "EU"
+      ],
+      "article_ids_by_profile": {
+        "jerusalem_all": [
+          "T001362",
+          "T006211",
+          "T011965",
+          "F000033",
+          "F009257",
+          "F009261"
+        ],
+        "jerusalem_balanced": [
+          "T001362",
+          "T006211",
+          "T011965",
+          "F000033",
+          "F009257",
+          "F009261"
+        ]
+      },
+      "g01_subtitle": "Bài {anchor}: lân cận từ Jerusalem"
+    },
+    "hide_relation_labels": [
+      "co_mentioned"
+    ],
+    "topic_article_ids": [
+      "T001362",
+      "T006211",
+      "T011965",
+      "F000033",
+      "F009257",
+      "F009261"
+    ],
+    "topic_article_titles": {
+      "T001362": "Trump says giving peace a chance before U.S. embassy move to Jerusalem: interview",
+      "T006211": "Trump spokesman says of possibility of U.S. Embassy in Jerusalem: 'Stay tuned'",
+      "T011965": "U.S. vetoes U.N. call for withdrawal of Trump Jerusalem decision",
+      "F000033": "Trump Only Cares About Trump; Why He Is Recognizing Jerusalem Today",
+      "F009257": "WATCH: 3 PRESIDENTS Before Trump Promised To Move U.S. Embassy To Jerusalem",
+      "F009261": "WHY TRUMP IS RIGHT To Recognize Jerusalem As Israel’s Capital"
+    },
+    "allowed_edge_keys": [
+      [
+        "E:Barack Obama",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Barack Obama",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:Benjamin Netanyahu",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:Benjamin Netanyahu",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:Benjamin Netanyahu",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:Benjamin Netanyahu",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:Benjamin Netanyahu",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Benjamin Netanyahu",
+        "E:United Nations",
+        "co_mentioned"
+      ],
+      [
+        "E:Benjamin Netanyahu",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Benjamin Netanyahu",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:California",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Hillary Clinton",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Iran",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:Benjamin Netanyahu",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:United Nations",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Israel",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:Benjamin Netanyahu",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:United Nations",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Jerusalem",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:New York",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:Benjamin Netanyahu",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:United Nations",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Palestine",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Senate",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:Benjamin Netanyahu",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:United Nations",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:Trump",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Benjamin Netanyahu",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:United Nations",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:US embassy",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:United Nations",
+        "E:Benjamin Netanyahu",
+        "co_mentioned"
+      ],
+      [
+        "E:United Nations",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:United Nations",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:United Nations",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:United Nations",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:United Nations",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:United Nations",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:United Nations",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Benjamin Netanyahu",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:United Nations",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:Washington",
+        "co_mentioned"
+      ],
+      [
+        "E:United States",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:Benjamin Netanyahu",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:California",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:New York",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:United Nations",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:Washington",
+        "E:White House",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:Barack Obama",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:Hillary Clinton",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:Iran",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:Israel",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:Jerusalem",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:Palestine",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:Senate",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:Trump",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:US embassy",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:United States",
+        "co_mentioned"
+      ],
+      [
+        "E:White House",
+        "E:Washington",
+        "co_mentioned"
+      ]
+    ],
+    "topic_displayed_article_ids": [
+      "T001362",
+      "T006211",
+      "T011965",
+      "F000033",
+      "F009257",
+      "F009261"
+    ]
+  }
+}

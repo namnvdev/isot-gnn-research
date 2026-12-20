@@ -1,0 +1,7 @@
+{
+  "windows": 8318,
+  "window": 20,
+  "stride": 5,
+  "min_cooccurrences": 3,
+  "vocab": 4000
+}

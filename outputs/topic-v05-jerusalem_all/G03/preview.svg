@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="432pt" viewBox="0 0 648 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-20T18:59:46.324122</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 648 432 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 339.564454 136.411865 
+Q 417.085406 213.839804 494.606358 291.267742 
+" clip-path="url(#p8f13b2daaf)" style="fill: none; stroke: #9aa5b1; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 308.435546 136.411865 
+Q 230.914594 213.839804 153.393642 291.267742 
+" clip-path="url(#p8f13b2daaf)" style="fill: none; stroke: #9aa5b1; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 488.169618 306.813913 
+Q 323.999479 306.813913 159.82934 306.813913 
+" clip-path="url(#p8f13b2daaf)" style="fill: none; stroke: #9aa5b1; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_5">
+     <path d="M 306.640625 131.469056 
+L 341.359375 131.469056 
+Q 346.639375 131.469056 346.639375 126.189056 
+L 346.639375 115.543118 
+Q 346.639375 110.263118 341.359375 110.263118 
+L 306.640625 110.263118 
+Q 301.360625 110.263118 301.360625 115.543118 
+L 301.360625 126.189056 
+Q 301.360625 131.469056 306.640625 131.469056 
+z
+" style="fill: #b36d27; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="324" y="123.901399" transform="rotate(-0 324 123.901399)">Israel</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_6">
+     <path d="M 479.434798 317.416882 
+L 540.90761 317.416882 
+Q 546.18761 317.416882 546.18761 312.136882 
+L 546.18761 301.490944 
+Q 546.18761 296.210944 540.90761 296.210944 
+L 479.434798 296.210944 
+Q 474.154798 296.210944 474.154798 301.490944 
+L 474.154798 312.136882 
+Q 474.154798 317.416882 479.434798 317.416882 
+z
+" style="fill: #b36d27; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="510.171204" y="309.849226" transform="rotate(-0 510.171204 309.849226)">Jerusalem</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_7">
+     <path d="M 118.386296 317.416882 
+L 157.271296 317.416882 
+Q 162.551296 317.416882 162.551296 312.136882 
+L 162.551296 301.490944 
+Q 162.551296 296.210944 157.271296 296.210944 
+L 118.386296 296.210944 
+Q 113.106296 296.210944 113.106296 301.490944 
+L 113.106296 312.136882 
+Q 113.106296 317.416882 118.386296 317.416882 
+z
+" style="fill: #b36d27; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="137.828796" y="309.849226" transform="rotate(-0 137.828796 309.849226)">Trump</text>
+   </g>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #183652" x="324" y="31.8925" transform="rotate(-0 324 31.8925)">G03 — Đồ thị thực thể và quan hệ ứng viên</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #34495e" x="324" y="55.58625" transform="rotate(-0 324 55.58625)">Jerusalem toàn bộ sau làm sạch: 3 nút; 3 nhóm cạnh hiển thị</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #34495e" x="324" y="410.480313" transform="rotate(-0 324 410.480313)">Cạnh xám: đồng nhắc; cạnh có nhãn: quan hệ ứng viên. Chưa xác minh sự kiện.</text>
+  </g>
+  <g id="legend_1">
+   <g id="patch_8">
+    <path d="M 288.064844 373.400312 
+L 308.064844 373.400312 
+L 308.064844 366.400312 
+L 288.064844 366.400312 
+z
+" style="fill: #b36d27"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="316.064844" y="373.400312" transform="rotate(-0 316.064844 373.400312)">Thực thể</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8f13b2daaf">
+   <rect x="51.84" y="71.28" width="544.32" height="285.12"/>
+  </clipPath>
+ </defs>
+</svg>

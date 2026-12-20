@@ -1,0 +1,16 @@
+{
+  "profile": "full",
+  "seed": 2026,
+  "min_df": 5,
+  "max_vocab": 5000,
+  "max_words_per_doc": 100,
+  "knn_k": 5,
+  "cosine_threshold": 0.15,
+  "knn_batch": 128,
+  "word_window": 2,
+  "pmi_window": 20,
+  "pmi_stride": 10,
+  "pmi_min_count": 5,
+  "entities_file": "entities_isot.json",
+  "visualization_file": "visualization.vi.json"
+}
